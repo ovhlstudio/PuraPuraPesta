@@ -1,0 +1,52 @@
+{
+    "name": "MusicPlayer",
+    "servePort": 34872,
+    "tree": {
+        "$className": "DataModel",
+
+        "ReplicatedStorage": {
+            "OVHL": {
+                "$path": "src/ReplicatedStorage/OVHL",
+                "$ignoreUnknownInstances": true
+            }
+        },
+
+        "ServerScriptService": {
+            "OVHL": {
+                "$path": "src/ServerScriptService/OVHL",
+                "$ignoreUnknownInstances": true
+            }
+        },
+
+        "ServerStorage": {
+            "OVHL": {
+                "$path": "src/ServerStorage/OVHL",
+                "$ignoreUnknownInstances": true
+            }
+        },
+
+        "StarterGui": {
+            "OVHL": {
+                "$path": "src/StarterGui/OVHL",
+                "$ignoreUnknownInstances": true
+            }
+        },
+
+        "StarterPack": {
+            "OVHL": {
+                "$path": "src/StarterPack/OVHL",
+                "$ignoreUnknownInstances": true
+            }
+        },
+
+        "StarterPlayer": {
+            "$className": "StarterPlayer",
+            "StarterPlayerScripts": {
+                "OVHL": {
+                    "$path": "src/StarterPlayer/StarterPlayerScripts/OVHL",
+                    "$ignoreUnknownInstances": true
+                }
+            }
+        }
+    }
+}
